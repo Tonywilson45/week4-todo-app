@@ -89,10 +89,14 @@ app.delete('/todos/:id', (req, res, next) => {
     }   
 });
 
+app.get("/", (req, res) => {
+  res.send("WEEK4 TODO APP API IS RUNNING");
+} );  
+
 // GLOBAL ERROR HANDLER
 app.use(errorHandler);
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
-  console.log(`APP is listening on port ${PORT}`);
+  console.log(`Server running on port ${PORT}`);
 });
